@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Détails Leçon{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+
+    <h1>Détails de la Leçon</h1>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><strong>ID :</strong> {{ lecon.id }}</li>
+        <li class="list-group-item"><strong>Titre :</strong> {{ lecon.titre }}</li>
+        <li class="list-group-item"><strong>Contenu :</strong> {{ lecon.contenu }}</li>
+    </ul>
+
+    <a href="{{ path('app_lecon_edit', {id: lecon.id}) }}" class="btn btn-warning">
+        <i class="fas fa-edit"></i> Modifier
+    </a>
+
+    <a href="{{ path('app_lecon_index') }}" class="btn btn-secondary">
+        <i class="fas fa-arrow-left"></i> Retour
+    </a>
+
+</div>
+{% endblock %}
